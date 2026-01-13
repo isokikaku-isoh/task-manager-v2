@@ -1533,7 +1533,8 @@
                 const response = await fetch(API_URL, {
                     method: 'POST',
                     headers: { 'Content-Type': 'text/plain' },
-                    body: JSON.stringify({ action, ...data })
+                    body: JSON.stringify({ action, ...data }),
+                    redirect: 'follow'
                 });
                 const result = await response.json();
                 if (result.success) {
